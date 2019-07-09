@@ -1,31 +1,41 @@
 [2, 3, 4, 5, 7, 11, 12, 13, 14, 15, 16, 19, 21, 22, 23, 41, 71, 73, 85, 119, 124, 127, 130, 147, 154]
 
 2.
+```html
 <p>The probability of getting all 158 questions is: \[\frac{1}{5^{44}}
 * \frac{1}{5^{67}} * \frac{1}{5^{47}} \approx \frac{1}{2.7 *
 10^{110}}\]</p>
+```
 
 3.
+```html
 <p>\[m_{x} = m_{f22} \times \left(\frac{12.5}{19}\right)^{3} \approx 5,600\mathrm{kg}\]</p>
 
 <p>\[\frac{5,600 \mathrm{kg} \times 0.9\mathrm{g} \times 1.4 \text{
 meters}}{3.6 \text{ seconds}} = 19.2\mathrm{kW}\]</p>
-
+```
 4.
+```html
 <p>\[
 (6.022\times10^{23})\times75\mathrm{g}\approx4.52\times10^{22}\mathrm{kg}\]</p>
+```
 
 5.
+```html
 <p>\[ \frac{3\text{
 trillion}\frac{\mathrm{miles}}{\mathrm{year}}}{30\frac{\mathrm{mph}}{\text{car}}}\approx10\text{
 million cars} \]</p>
+```
 
 7.
+```html
 <p>\[\text{Gravitational potential energy} = \frac{1}{2} \times 65\mathrm{kg} \times \text{(Earth escape velocity)}^{2}\]</p>
 
 <p>\[\Delta v = v_\text{exhaust} \ln \frac {m_\text{start}} {m_\text{end}}\]</p>
+```
 
 11.
+```html
 <p>\[\text{Period}=\frac{1}{\text{Frequency}}=\frac{1}{\frac{300
 \text{ billion birds}}{4\pi\times\text{Earth radius}^2}\times
 1\frac{\frac{\text{poop}}{\text{bird}}}{\text{hour}}\times16\frac{\text{hours}}{\text{day}}\times
@@ -36,9 +46,12 @@ cm}^2}{\text{mouth}}}=195\text{ years}\]</p>
 oz}}{\text{day}}}{3\text{
 trillion}\frac{\mathrm{miles}}{\text{year}}}=0.335 \mathrm{ mm}^2 =
 13\text{ miles per gallon}\]</p>
+```
 
 12.
+```html
 <p>\[100\textrm{km}\times100\textrm{km}\times6\textrm{cm}=0.6\textrm{km}^3\]</p>
+```
 
 13.
 <p>\[\frac{5\text{ billion people}\times
